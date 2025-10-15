@@ -1,0 +1,225 @@
+:root {
+    --bg-color: #1a1a1a;
+    --sidebar-bg-color: #252526;
+    --card-bg-color: #2a2a2b;
+    --text-color: #e0e0e0;
+    --text-color-secondary: #a0a0a0;
+    --primary-color: #007acc;
+    --accent-color-green: #2ecc71;
+    --accent-color-red: #e74c3c;
+    --accent-color-orange: #f39c12;
+    --border-color: #444;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+header {
+    background-color: var(--sidebar-bg-color);
+    color: var(--text-color);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+header h2 {
+    margin: 0;
+    font-weight: normal;
+    font-size: 1rem;
+    color: var(--text-color-secondary);
+}
+
+.header-actions button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.header-actions button:hover {
+    background-color: #005a9e;
+}
+
+main {
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: var(--sidebar-bg-color);
+    padding: 2rem 1rem;
+    border-right: 1px solid var(--border-color);
+    height: 100vh;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    color: var(--text-color);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar nav ul li a:hover,
+.sidebar nav ul li a.active {
+    background-color: var(--primary-color);
+}
+
+.sidebar nav ul li a i {
+    width: 20px;
+    text-align: center;
+}
+
+.dashboard-section {
+    padding: 2rem;
+    width: 100%;
+    display: none;
+}
+
+#main-dashboard {
+    display: block;
+}
+
+.dashboard-section h3 {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#data-display table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: var(--card-bg-color);
+}
+
+#data-display th,
+#data-display td {
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    text-align: left;
+}
+
+#data-display th {
+    background-color: var(--sidebar-bg-color);
+}
+
+#bottleneck-analysis h4 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: var(--accent-color-red);
+    font-size: 1.25rem;
+}
+
+#bottleneck-analysis p {
+    margin-bottom: 1rem;
+    color: var(--text-color-secondary);
+}
+
+#bottleneck-analysis table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: var(--card-bg-color);
+}
+
+#bottleneck-analysis th,
+#bottleneck-analysis td {
+    border: 1px solid var(--border-color);
+    padding: 1rem;
+    text-align: left;
+}
+
+#bottleneck-analysis th {
+    background-color: var(--sidebar-bg-color);
+}
+
+#performance-charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
+}
+
+#performance-charts canvas {
+    background-color: var(--card-bg-color);
+    padding: 1rem;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+}
+
+#export-reports button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-right: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+#export-reports button:hover {
+    background-color: #005a9e;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: var(--card-bg-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.card-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.card-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.card-label {
+    font-size: 1rem;
+    color: var(--text-color-secondary);
+}

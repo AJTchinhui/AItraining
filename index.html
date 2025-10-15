@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiring Funnel Analysis Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Hiring Funnel Analysis Dashboard</h1>
+        <h2>Identify Bottlenecks, Optimize Conversions, Drive Results</h2>
+        <div class="header-actions">
+            <button id="upload-btn">Upload Hiring Data</button>
+            <button id="sample-btn">View Sample Analysis</button>
+            <input type="file" id="csv-file" accept=".csv" style="display: none;">
+        </div>
+    </header>
+    <main>
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#main-dashboard"><i class="fa-solid fa-chart-pie"></i> Main Dashboard</a></li>
+                    <li><a href="#bottleneck-analysis"><i class="fa-solid fa-filter-circle-xmark"></i> Bottleneck Analysis</a></li>
+                    
+                    <li><a href="#export-reports"><i class="fa-solid fa-file-arrow-down"></i> Export & Reports</a></li>
+                    <li><a href="#insights"><i class="fa-solid fa-lightbulb"></i> Insights</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <section id="main-dashboard" class="dashboard-section">
+            <h3><i class="fa-solid fa-chart-pie"></i> Comprehensive Hiring Insights</h3>
+            <div id="data-display"></div>
+    <div class="charts-container">
+        <canvas id="jobAgeVsApplicantsChart"></canvas>
+        <canvas id="hiringFunnelChart"></canvas>
+    </div>
+        </section>
+        <section id="bottleneck-analysis" class="dashboard-section" style="display: none;">
+            <h3><i class="fa-solid fa-filter-circle-xmark"></i> Critical Bottlenecks Detected</h3>
+        </section>
+        <section id="performance-charts" class="dashboard-section" style="display: none;">
+            <h3><i class="fa-solid fa-chart-line"></i> Performance Metrics</h3>
+            
+        </section>
+        <section id="export-reports" class="dashboard-section" style="display: none;">
+            <h3><i class="fa-solid fa-file-arrow-down"></i> Export Analysis</h3>
+            <button id="export-pdf">Export as PDF</button>
+            <button id="export-csv">Export Bottlenecks as CSV</button>
+            <button id="export-png">Export Charts as PNG</button>
+        </section>
+        <section id="insights" class="dashboard-section" style="display: none;">
+            <h3><i class="fa-solid fa-lightbulb"></i> Generated Insights</h3>
+            <div id="insights-display"></div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
